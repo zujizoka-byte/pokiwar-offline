@@ -5,7 +5,7 @@
 [![Download](https://img.shields.io/badge/📥%20Tải%20Full%20Source-Tại%20đây-22c55e?style=for-the-badge)](#-tải-full-source-client--server--godot)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#-hướng-dẫn-cài-đặt--chạy-cho-người-mới)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B%20LTS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![Godot](https://img.shields.io/badge/Godot-4.7.2%20·%20120%20FPS-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
+[![Godot](https://img.shields.io/badge/Godot-4.7.2%20·%20120%20FPS-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/download/archive/4.7.2-stable/)
 
 **Bản chơi Pokiwar / Pokiverse Offline 100% trên Windows · 120 FPS · Bot Siêu AI · 150 Boss (2 Vũ Trụ) · Trang Admin**
 
@@ -19,7 +19,8 @@
 
 | Gói cần tải | Bao gồm | Link tải |
 | :--- | :--- | :--- |
-| **📦 Full Source Pokiwar Offline** | Client game + Server offline + Godot 4.7.2 + file chạy 1-Click | 🔗 **[👉 TẢI FULL SOURCE TẠI ĐÂY](#)** *(Đang cập nhật link)* |
+| **📦 Full Source Pokiwar Offline** | Client game + Server offline + file chạy 1-Click | 🔗 **[👉 TẢI FULL SOURCE TẠI ĐÂY](#)** *(Đang cập nhật link)* |
+| **🎮 Godot Engine 4.7.2 (Win64)** *(Dùng để chạy game)* | Bản chuẩn Windows 64-bit (`Godot_v4.7.2-stable_win64.exe`) | 🔗 **[Tải trực tiếp (.zip)](https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_win64.exe.zip)** · [Trang chính thức](https://godotengine.org/download/archive/4.7.2-stable/) |
 | **⚙️ Node.js 20+ (Bản LTS)** *(Bắt buộc cài 1 lần)* | Môi trường chạy Server local trên Windows | 🔗 **[Tải Node.js LTS chính thức](https://nodejs.org/)** |
 
 ---
@@ -41,7 +42,7 @@
    - `Mo_Trang_Admin.bat` *(File nhấn đúp để mở Trang Admin)*
    - `Pokiverse_Project\` *(Client game)*
    - `Pokiverse_Server\` *(Máy chủ offline)*
-   - Thư mục chứa `Godot_v4.7.2-stable_win64.exe` *(File chạy sẽ tự động tìm thấy trên mọi ổ đĩa)*
+   - File (hoặc thư mục giải nén) `Godot_v4.7.2-stable_win64.exe` — nếu chưa có sẵn trong gói tải về, tải bản **[Godot 4.7.2 Win64 (.zip)](https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_win64.exe.zip)** ở bảng trên rồi giải nén thẳng vào thư mục game *(file chạy 1-Click sẽ tự động tìm thấy trên mọi ổ đĩa)*
 3. *(Chỉ làm bước này nếu bên trong `Pokiverse_Server\` chưa có sẵn thư mục `node_modules`)*:
    Mở `cmd` bên trong thư mục `Pokiverse_Server` và chạy:
    ```cmd
@@ -138,7 +139,7 @@
 | Vấn đề | Cách khắc phục |
 | :--- | :--- |
 | **Mở game báo lỗi mạng / không đăng nhập được** | Kiểm tra cửa sổ nhỏ **Pokiverse Offline Server** còn chạy không; nếu đã tắt thì nhấn đúp lại `Choi_Pokiverse_Offline.bat`. |
-| **Báo không tìm thấy Godot** | Đặt file (hoặc thư mục giải nén) `Godot_v4.7.2-stable_win64.exe` vào cùng thư mục chứa game. |
+| **Báo không tìm thấy Godot** | Tải **[Godot 4.7.2 Win64 (.zip)](https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_win64.exe.zip)** rồi giải nén file `Godot_v4.7.2-stable_win64.exe` vào cùng thư mục chứa game. |
 | **Báo lỗi thiếu module / `tsx is not recognized`** | Mở `cmd` trong `Pokiverse_Server`, chạy `npm install` rồi mở lại game. |
 | **Đổi Độ khó Boss / giảm giá Shop chưa thấy cập nhật** | Đóng game mở lại (hoặc Đăng xuất → Đăng nhập lại) để client tải số liệu mới. |
 | **Sao lưu & khôi phục Save** | Bấm **💾 Backup Save** trên Trang Admin hoặc sao chép file `Pokiverse_Server/data/state.json`. |
