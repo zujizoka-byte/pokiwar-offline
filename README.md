@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Pokiwar Offline (Pokiverse)
+# ⚡ Pokiwar Offline
 
 [![Download](https://img.shields.io/badge/📥%20Tải%20Full%20Source-Tại%20đây-22c55e?style=for-the-badge)](#-tải-full-source-client--server--godot)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#-hướng-dẫn-cài-đặt--chạy-cho-người-mới)
