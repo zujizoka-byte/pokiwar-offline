@@ -19,7 +19,7 @@
 
 | Gói cần tải | Bao gồm | Link tải |
 | :--- | :--- | :--- |
-| **📦 Full Source Pokiwar Offline** | Client game + Server offline + file chạy 1-Click | 🔗 **[Link 1](#) ** *  [Link 2](#)   [Link 3](#)  * |
+| **📦 Full Source Pokiwar Offline** | Client game + Server offline + file chạy 1-Click | 🔗 [Link 1](#)   [Link 2](#)   [Link 3](#)  |
 | **🎮 Godot Engine 4.7.2 (Win64)** *(Dùng để chạy game)* | Bản chuẩn Windows 64-bit (`Godot_v4.7.2-stable_win64.exe`) | 🔗 **[Tải trực tiếp (.zip)](https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_win64.exe.zip)** · [Trang chính thức](https://godotengine.org/download/archive/4.7.2-stable/) |
 | **⚙️ Node.js 20+ (Bản LTS)** *(Bắt buộc cài 1 lần)* | Môi trường chạy Server local trên Windows | 🔗 **[Tải Node.js LTS chính thức](https://nodejs.org/)** |
 
